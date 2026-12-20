@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "packs": [
+    {
+      "id": "core",
+      "label": "Core Data & UI",
+      "version": 1,
+      "url": "https://github.com/samsunggon/bossmu-igcn/releases/download/assets-v1/core.zip",
+      "md5": "89ffa91d952f5bae4d45beb0076607bd",
+      "size": 35770032,
+      "required": true
+    },
+    {
+      "id": "characters",
+      "label": "Characters & Items",
+      "version": 1,
+      "url": "https://github.com/samsunggon/bossmu-igcn/releases/download/assets-v1/characters.zip",
+      "md5": "aec5b69f7ec8b9c57601abc6249d5a5d",
+      "size": 175679399,
+      "required": true
+    },
+    {
+      "id": "worlds_a",
+      "label": "World Maps (1/2)",
+      "version": 1,
+      "url": "https://github.com/samsunggon/bossmu-igcn/releases/download/assets-v1/worlds_a.zip",
+      "md5": "64d6d14ec8c5dfb9ce529307b3eed15f",
+      "size": 114494667,
+      "required": true
+    },
+    {
+      "id": "worlds_b",
+      "label": "World Maps (2/2)",
+      "version": 1,
+      "url": "https://github.com/samsunggon/bossmu-igcn/releases/download/assets-v1/worlds_b.zip",
+      "md5": "25e13cadcc9e23b93b9c06a78804f0be",
+      "size": 209087934,
+      "required": true
+    },
+    {
+      "id": "audio",
+      "label": "Sound & Music",
+      "version": 1,
+      "url": "https://github.com/samsunggon/bossmu-igcn/releases/download/assets-v1/audio.zip",
+      "md5": "e5f60b90ffe62af7c599253dc7303609",
+      "size": 323200703,
+      "required": true
+    }
+  ],
+  "patches": []
+}
