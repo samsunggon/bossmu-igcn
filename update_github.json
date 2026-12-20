@@ -1,6 +1,6 @@
 {
-  "versionCode": 699,
-  "versionName": "v6.4.59",
-  "updateUrl": "https://github.com/samsunggon/bossmu-igcn/releases/latest/download/BossMU.apk",
-  "changeLog": "- Added Dynamic Joystick (auto-hides when idle & spawns where you touch)\n- Added Q / W / E potion quick-slots below the joystick area\n- Preserved hold-to-pick potion menu (550ms) and live stack counts on Q / W / E\n- Added joystick touch guard so tapping potions won't trigger movement"
+  "versionCode": 700,
+  "versionName": "v6.4.60",
+  "updateUrl": "https://github.com/samsunggon/bossmu-igcn/releases/download/v6.4.60/BossMU.apk",
+  "changeLog": "- Fixed active Master Skills not showing in skill list popup\n- Replaced old Cyclone with Cyclone Strengthener\n- Switched to Thin APK launcher with fast pack & delta patch updates"
 }
