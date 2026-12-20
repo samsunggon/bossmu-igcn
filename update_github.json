@@ -1,6 +1,6 @@
 {
-  "versionCode": 696,
-  "versionName": "6.4.56",
+  "versionCode": 699,
+  "versionName": "v6.4.59",
   "updateUrl": "https://github.com/samsunggon/bossmu-igcn/releases/latest/download/BossMU.apk",
-  "changeLog": "- Classic Season 6 NPC Shop Revamp\n- Enlarged 2x Potions in NPC Shop\n- BossMU GitHub Auto-Updater Test (v6.4.56)"
+  "changeLog": "- Added Dynamic Joystick (auto-hides when idle & spawns where you touch)\n- Added Q / W / E potion quick-slots below the joystick area\n- Preserved hold-to-pick potion menu (550ms) and live stack counts on Q / W / E\n- Added joystick touch guard so tapping potions won't trigger movement"
 }
