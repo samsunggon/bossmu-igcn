@@ -1,6 +1,6 @@
 {
-  "versionCode": 701,
-  "versionName": "v6.4.61",
-  "updateUrl": "https://github.com/samsunggon/bossmu-igcn/releases/download/v6.4.61/BossMU.apk",
-  "changeLog": "- Fixed white screen / force close on Thin APK after downloading game packs\n- Downloaded game data is preserved (no re-download needed)"
+  "versionCode": 704,
+  "versionName": "v6.4.64",
+  "updateUrl": "https://github.com/samsunggon/bossmu-igcn/releases/download/v6.4.64/BossMU.apk",
+  "changeLog": "- Master Skill Tree now matches the PC client: correct Season 6 skill icons, mastery/rank layout and learn requirements\n- Master skill learn/reset results refresh live in the tree and character stat window\n- Fixed NPC shop / warehouse talk state and item-use lock after closing windows\n- Reset Fruits work while wearing equipment; Reset Character Point available on mobile\n- Mobile client now disconnects when GM uses \"Disconnect with Message\"\n- Synced PC client data (socket, set/item options, Master Skill Tree)"
 }
