@@ -1,6 +1,6 @@
 {
-  "versionCode": 704,
-  "versionName": "v6.4.64",
-  "updateUrl": "https://github.com/samsunggon/bossmu-igcn/releases/download/v6.4.64/BossMU.apk",
-  "changeLog": "- Master Skill Tree now matches the PC client: correct Season 6 skill icons, mastery/rank layout and learn requirements\n- Master skill learn/reset results refresh live in the tree and character stat window\n- Fixed NPC shop / warehouse talk state and item-use lock after closing windows\n- Reset Fruits work while wearing equipment; Reset Character Point available on mobile\n- Mobile client now disconnects when GM uses \"Disconnect with Message\"\n- Synced PC client data (socket, set/item options, Master Skill Tree)"
+  "versionCode": 705,
+  "versionName": "v6.4.65",
+  "updateUrl": "https://github.com/samsunggon/bossmu-igcn/releases/download/v6.4.65/BossMU.apk",
+  "changeLog": "- Fixed FPS counter x2 bug (60 FPS now displays ~60 FPS instead of 120) and set 60 FPS as default on login with gold highlight in Mobile Performance\n- Adjusted default camera zoom out and preserved 3D camera zoom level when warping between maps\n- Aligned bottom HUD coordinates and FPS text inside the dark caption sockets\n- Synced missing Rage Fighter / player asset pack files (phoenixsoul.ozj and armor/glove models)"
 }
