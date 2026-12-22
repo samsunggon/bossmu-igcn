@@ -15215,6 +15215,11 @@
     "size": 7044
   },
   {
+    "path": "local/eng/itemtooltip_eng.bmd",
+    "md5": "05936204fa7fced4b8d020474806763f",
+    "size": 1015812
+  },
+  {
     "path": "local/eng/jewelofharmonyoption_eng.bmd",
     "md5": "8524f4aed649e73239edec6241490a14",
     "size": 5400
@@ -15226,12 +15231,12 @@
   },
   {
     "path": "local/eng/masterskills6_eng.bmd",
-    "md5": "c6a4a41bf880cfd28466df299ee5b347",
+    "md5": "4248e940b23ef3ae17ca282646525443",
     "size": 57204
   },
   {
     "path": "local/eng/masterskilltooltips6.bmd",
-    "md5": "d75f6b0c50012723c6380bd62d1662de",
+    "md5": "5a3a121637f64b5a32f77011dd111f40",
     "size": 315396
   },
   {
@@ -15418,6 +15423,11 @@
     "path": "local/itemaddoption.bmd",
     "md5": "87e651427e136c1d3be3149f2ee43131",
     "size": 131072
+  },
+  {
+    "path": "local/itemsetoption.bmd",
+    "md5": "a56055a38ea84f1a392e91fb5e372b6a",
+    "size": 7044
   },
   {
     "path": "local/itemsettype.bmd",
@@ -60645,6 +60655,16 @@
     "size": 92350
   },
   {
+    "path": "player/armormale74.bmd",
+    "md5": "a2db55fd5f2887195514c931e44ac536",
+    "size": 129160
+  },
+  {
+    "path": "player/armormale74_inven.bmd",
+    "md5": "38e2de121178efb5d5beff63030595bc",
+    "size": 123674
+  },
+  {
     "path": "player/armormaletest20.bmd",
     "md5": "048a52e88e10aaabf626f08a96e37230",
     "size": 38055
@@ -60703,6 +60723,11 @@
     "path": "player/blackdrager_upper.ozj",
     "md5": "ecb5b37307e85677beda501eba911175",
     "size": 39441
+  },
+  {
+    "path": "player/boot74.ozj",
+    "md5": "ef8859614cfd133a9f56efd749d1cd17",
+    "size": 34505
   },
   {
     "path": "player/boot_10c.ozj",
@@ -61065,6 +61090,11 @@
     "size": 25456
   },
   {
+    "path": "player/bootmale74.bmd",
+    "md5": "69747a1c2244901c5a93b367b8b04dd3",
+    "size": 58498
+  },
+  {
     "path": "player/bootmaletest20.bmd",
     "md5": "00d9657cd561bae4d02e105b74cfc469",
     "size": 26871
@@ -61170,6 +61200,11 @@
     "size": 13144
   },
   {
+    "path": "player/boots_12.ozj",
+    "md5": "b6a1137be6033479e4ac142b3d1b263b",
+    "size": 10578
+  },
+  {
     "path": "player/boots_13m.ozj",
     "md5": "f34db184122f1537f0a3ba960b22e174",
     "size": 11973
@@ -61238,6 +61273,11 @@
     "path": "player/cepter.ozj",
     "md5": "15d09f9342d7a6fe3c88ff4e0d57c6a3",
     "size": 37560
+  },
+  {
+    "path": "player/cggg.ozj",
+    "md5": "955d12ac96fc36d0221a9c67c1c4b96e",
+    "size": 2829
   },
   {
     "path": "player/cobraset_boots_s.ozj",
@@ -62005,6 +62045,11 @@
     "size": 13632
   },
   {
+    "path": "player/gloves_10b.ozt",
+    "md5": "dc1a46b75f28473e21551610bee595e8",
+    "size": 4144
+  },
+  {
     "path": "player/gloves_10c.ozj",
     "md5": "1f1c834347d68e349e6c9eb0e327e753",
     "size": 14139
@@ -62013,6 +62058,11 @@
     "path": "player/gloves_11.ozj",
     "md5": "10c2f07893161c3133fdf9bcccebf102",
     "size": 13968
+  },
+  {
+    "path": "player/gloves_12.ozj",
+    "md5": "2ed681520247d64bb2e0966eeee5b40f",
+    "size": 11520
   },
   {
     "path": "player/gloves_13m.ozj",
@@ -62270,6 +62320,11 @@
     "size": 11082
   },
   {
+    "path": "player/head_12.ozj",
+    "md5": "669d5f4e1c1dd2dcf7b9b5ad61c8ce57",
+    "size": 9774
+  },
+  {
     "path": "player/head_13m.ozj",
     "md5": "ff4a021297bd6135ed18c60afb3e8a3d",
     "size": 12282
@@ -62473,6 +62528,11 @@
     "path": "player/helmelfc02.bmd",
     "md5": "e1bcc7a3b316645a810b0548c668e528",
     "size": 6864
+  },
+  {
+    "path": "player/helmet74.ozj",
+    "md5": "43d5cc6adc451834f8adfa2c00f4b6b4",
+    "size": 17115
   },
   {
     "path": "player/helmet_s.ozj",
@@ -62690,6 +62750,11 @@
     "size": 40670
   },
   {
+    "path": "player/helmmale74.bmd",
+    "md5": "00b8537d0b153d6457c4509f4be59e5c",
+    "size": 60904
+  },
+  {
     "path": "player/helmmaletest20.bmd",
     "md5": "64e2fc370e54b17baf040863399fbfa3",
     "size": 32343
@@ -62773,6 +62838,11 @@
     "path": "player/hoblinset_upper.ozj",
     "md5": "9f3203c684b02f108f4aebe15f4cc9e5",
     "size": 41058
+  },
+  {
+    "path": "player/horn.ozj",
+    "md5": "4488aed5f3c0a50d65a5a31874eeb082",
+    "size": 14616
   },
   {
     "path": "player/hqhair_r.ozj",
@@ -63480,6 +63550,11 @@
     "size": 16432
   },
   {
+    "path": "player/lower74.ozj",
+    "md5": "f4b1412c3a7ad127db3fde44a094b9d3",
+    "size": 33875
+  },
+  {
     "path": "player/lower_02_m.ozj",
     "md5": "3920db11815dcbe02fbad1f01eb5b584",
     "size": 35504
@@ -63603,6 +63678,11 @@
     "path": "player/lower_11.ozj",
     "md5": "a79de662a3fa403f0fe77f84972d4f5b",
     "size": 34847
+  },
+  {
+    "path": "player/lower_12.ozj",
+    "md5": "2e9f1b9b70442dfdc204e74b8644668f",
+    "size": 28413
   },
   {
     "path": "player/lower_13m.ozj",
@@ -64875,6 +64955,11 @@
     "size": 30158
   },
   {
+    "path": "player/pantmale74.bmd",
+    "md5": "117d443b95badc54836536a1d4cadab8",
+    "size": 40984
+  },
+  {
     "path": "player/pantmaletest20.bmd",
     "md5": "c42cafa69264846afdb9677b1c705952",
     "size": 43765
@@ -64923,6 +65008,11 @@
     "path": "player/pdmk_101_028.ozj",
     "md5": "c95181786980899d22ea908c934c3032",
     "size": 101474
+  },
+  {
+    "path": "player/phoenixsoul.ozj",
+    "md5": "e0c426d077f5394092bba591bda7e4b0",
+    "size": 105871
   },
   {
     "path": "player/player.bmd",
@@ -65510,6 +65600,11 @@
     "size": 94849
   },
   {
+    "path": "player/ssal74.ozj",
+    "md5": "649b354a04fdddef2c1130790b8be1f6",
+    "size": 19554
+  },
+  {
     "path": "player/sthorusbase.ozj",
     "md5": "ea7c8d93ba59f878cf550e50960e9a28",
     "size": 41997
@@ -65545,6 +65640,11 @@
     "size": 65584
   },
   {
+    "path": "player/tknighta.ozj",
+    "md5": "bff4d4599e980128149c8446bcdb3564",
+    "size": 96376
+  },
+  {
     "path": "player/upper.ozj",
     "md5": "a9e7a52f20eb20bc5f6be6ee41754476",
     "size": 44617
@@ -65553,6 +65653,11 @@
     "path": "player/upper22.ozj",
     "md5": "a9e7a52f20eb20bc5f6be6ee41754476",
     "size": 44617
+  },
+  {
+    "path": "player/upper74.ozj",
+    "md5": "36af6467da56ad40694e8714982d0760",
+    "size": 38351
   },
   {
     "path": "player/upper_02_m.ozj",
@@ -65658,6 +65763,11 @@
     "path": "player/upper_11.ozj",
     "md5": "da3e4c7f48fc00dd7b6aac3c09f576d4",
     "size": 36907
+  },
+  {
+    "path": "player/upper_12.ozj",
+    "md5": "be62c00000bb0d96660f7264b474215b",
+    "size": 25457
   },
   {
     "path": "player/upper_13m.ozj",
