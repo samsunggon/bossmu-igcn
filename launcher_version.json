@@ -22,7 +22,7 @@
     {
       "id": "worlds_a",
       "label": "World Maps (1/2)",
-      "version": 2,
+      "version": 1,
       "url": "https://github.com/samsunggon/bossmu-igcn/releases/download/assets-v1/worlds_a.zip",
       "md5": "64d6d14ec8c5dfb9ce529307b3eed15f",
       "size": 114494667,
@@ -31,7 +31,7 @@
     {
       "id": "worlds_b",
       "label": "World Maps (2/2)",
-      "version": 2,
+      "version": 1,
       "url": "https://github.com/samsunggon/bossmu-igcn/releases/download/assets-v1/worlds_b.zip",
       "md5": "25e13cadcc9e23b93b9c06a78804f0be",
       "size": 209087934,
@@ -40,7 +40,7 @@
     {
       "id": "audio",
       "label": "Sound & Music",
-      "version": 2,
+      "version": 1,
       "url": "https://github.com/samsunggon/bossmu-igcn/releases/download/assets-v1/audio.zip",
       "md5": "e5f60b90ffe62af7c599253dc7303609",
       "size": 323200703,
