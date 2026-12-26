@@ -4160,6 +4160,286 @@
     "size": 59808
   },
   {
+    "path": "interface/lostera_chat_v35/button.ozt",
+    "md5": "e22b5602f51806f916f63ae18ff04ae4",
+    "size": 65558
+  },
+  {
+    "path": "interface/lostera_chat_v35/field.ozt",
+    "md5": "ce418c812131dc4d882cbe6461362680",
+    "size": 65558
+  },
+  {
+    "path": "interface/lostera_chat_v35/panel.ozt",
+    "md5": "a9fdea93d77be70986805dcc853537f8",
+    "size": 65558
+  },
+  {
+    "path": "interface/lostera_hud_v32/attack_disabled.ozt",
+    "md5": "cb0e911a9fac7edbbffd757a6f27a465",
+    "size": 262166
+  },
+  {
+    "path": "interface/lostera_hud_v32/attack_normal.ozt",
+    "md5": "6a1a9b73ccf6c69e2cd2de4e4249d5f7",
+    "size": 262166
+  },
+  {
+    "path": "interface/lostera_hud_v32/attack_pressed.ozt",
+    "md5": "841a7bd18678dd41ea0f0ba07a66f207",
+    "size": 262166
+  },
+  {
+    "path": "interface/lostera_hud_v32/auto_hp.ozt",
+    "md5": "2d9ac7fcc080b5184fc89ec6a8cf5f27",
+    "size": 65558
+  },
+  {
+    "path": "interface/lostera_hud_v32/auto_hp_on.ozt",
+    "md5": "b6744e2a489050c05dbaf182b04b311b",
+    "size": 65558
+  },
+  {
+    "path": "interface/lostera_hud_v32/bag.ozt",
+    "md5": "571f56dd7a0374e54d3130fe774f2e6c",
+    "size": 65558
+  },
+  {
+    "path": "interface/lostera_hud_v32/bar_ag.ozt",
+    "md5": "8a9b564b59bd27bc1832c3b7c30a2334",
+    "size": 32790
+  },
+  {
+    "path": "interface/lostera_hud_v32/bar_empty.ozt",
+    "md5": "098177d0e211e77662df533e3f175d39",
+    "size": 32790
+  },
+  {
+    "path": "interface/lostera_hud_v32/bar_hp.ozt",
+    "md5": "bfbf71db954084301429c2dbd642344f",
+    "size": 32790
+  },
+  {
+    "path": "interface/lostera_hud_v32/bar_mp.ozt",
+    "md5": "9d9fd44f2f82a90e6f3ca46d3811b7d9",
+    "size": 32790
+  },
+  {
+    "path": "interface/lostera_hud_v32/bar_sd.ozt",
+    "md5": "b7848bb04abd227fe6cbc280f8a384c2",
+    "size": 32790
+  },
+  {
+    "path": "interface/lostera_hud_v32/char.ozt",
+    "md5": "3b388bffadc2749e3e57fe1a4ce54e71",
+    "size": 65558
+  },
+  {
+    "path": "interface/lostera_hud_v32/chat.ozt",
+    "md5": "14818536bb7cde79505910417515dd4c",
+    "size": 65558
+  },
+  {
+    "path": "interface/lostera_hud_v32/chat_frame.ozt",
+    "md5": "1ff1437dca13a8956a37ddd5a870f2f4",
+    "size": 131094
+  },
+  {
+    "path": "interface/lostera_hud_v32/clear_pk.ozt",
+    "md5": "b15a2a2514d8a5a9e36876818d435755",
+    "size": 65558
+  },
+  {
+    "path": "interface/lostera_hud_v32/cmd.ozt",
+    "md5": "ad60cc2b268b5ab6e0c1151f5353e3fe",
+    "size": 65558
+  },
+  {
+    "path": "interface/lostera_hud_v32/cycle.ozt",
+    "md5": "a6d56abbb1f3e3e1dcfec8f258e455ae",
+    "size": 262166
+  },
+  {
+    "path": "interface/lostera_hud_v32/event.ozt",
+    "md5": "f2aa07a4e9216a098434e0b4733b9420",
+    "size": 65558
+  },
+  {
+    "path": "interface/lostera_hud_v32/event_frame.ozt",
+    "md5": "bed03f31228e8097141b9f9e3c481467",
+    "size": 262166
+  },
+  {
+    "path": "interface/lostera_hud_v32/exp_fill.ozt",
+    "md5": "55c8a758f28d6a3a008a1a31756b5544",
+    "size": 32790
+  },
+  {
+    "path": "interface/lostera_hud_v32/exp_track.ozt",
+    "md5": "f3d3a4030eaa070735f2ec5a5e6d44ef",
+    "size": 32790
+  },
+  {
+    "path": "interface/lostera_hud_v32/expand_chat.ozt",
+    "md5": "07ccc4fa67af3adbde4be225495f10cd",
+    "size": 65558
+  },
+  {
+    "path": "interface/lostera_hud_v32/flag_v39.ozt",
+    "md5": "7919c4a0a9d7b5454d6bd562f0b873a4",
+    "size": 65558
+  },
+  {
+    "path": "interface/lostera_hud_v32/footer_back.ozt",
+    "md5": "dd3b291b6a243dbbd2dcea82e99d57e2",
+    "size": 65558
+  },
+  {
+    "path": "interface/lostera_hud_v32/helper_config.ozt",
+    "md5": "be62a11b49eeba01e0a5ec547a356aee",
+    "size": 65558
+  },
+  {
+    "path": "interface/lostera_hud_v32/helper_play.ozt",
+    "md5": "ed0b4e3e1f6d369776954b69556322ca",
+    "size": 65558
+  },
+  {
+    "path": "interface/lostera_hud_v32/helper_stop.ozt",
+    "md5": "795ec933fa0b93f6106a5df530a7bb4c",
+    "size": 65558
+  },
+  {
+    "path": "interface/lostera_hud_v32/hide.ozt",
+    "md5": "fb99c9ddf46eeb7f64dc73acb24d9613",
+    "size": 65558
+  },
+  {
+    "path": "interface/lostera_hud_v32/joystick_base.ozt",
+    "md5": "43803291b60657388b46c9416d952183",
+    "size": 262166
+  },
+  {
+    "path": "interface/lostera_hud_v32/joystick_thumb.ozt",
+    "md5": "ec4643b0f0e32b01a7e1c56200eeaf9c",
+    "size": 262166
+  },
+  {
+    "path": "interface/lostera_hud_v32/level_badge.ozt",
+    "md5": "8d0e37597ee094baa980d88be029453d",
+    "size": 16406
+  },
+  {
+    "path": "interface/lostera_hud_v32/map.ozt",
+    "md5": "7755c07fabf70f1b95a593cc126d3b05",
+    "size": 65558
+  },
+  {
+    "path": "interface/lostera_hud_v32/map_pill.ozt",
+    "md5": "8ced2baca61b06e2412d0d278c73b928",
+    "size": 65558
+  },
+  {
+    "path": "interface/lostera_hud_v32/menu.ozt",
+    "md5": "d85153b99a9fc60f6650dabcb9028294",
+    "size": 65558
+  },
+  {
+    "path": "interface/lostera_hud_v32/move.ozt",
+    "md5": "b5fb7e966ec4664ae4e87aa87815d41d",
+    "size": 65558
+  },
+  {
+    "path": "interface/lostera_hud_v32/pickup.ozt",
+    "md5": "78ed726d70dd1e41558c21448fd753dd",
+    "size": 262166
+  },
+  {
+    "path": "interface/lostera_hud_v32/portrait_dk.ozt",
+    "md5": "d3544efa3a873915168996559eaa56f5",
+    "size": 65558
+  },
+  {
+    "path": "interface/lostera_hud_v32/portrait_dl.ozt",
+    "md5": "63ccd169647bda461e4411db6eb2d9a0",
+    "size": 65558
+  },
+  {
+    "path": "interface/lostera_hud_v32/portrait_dw.ozt",
+    "md5": "f08c1f3e055e1edaea21248b3e14609a",
+    "size": 65558
+  },
+  {
+    "path": "interface/lostera_hud_v32/portrait_ef.ozt",
+    "md5": "d33e3b33b882d5163809f142ed488639",
+    "size": 65558
+  },
+  {
+    "path": "interface/lostera_hud_v32/portrait_mg.ozt",
+    "md5": "fddc769c81ead5d65f770e01e4bf3727",
+    "size": 65558
+  },
+  {
+    "path": "interface/lostera_hud_v32/portrait_rf.ozt",
+    "md5": "a0ad99269e92fc56ba633345b85d0b89",
+    "size": 65558
+  },
+  {
+    "path": "interface/lostera_hud_v32/portrait_sm.ozt",
+    "md5": "eeb122a9797a3e7d68b840b2697ae037",
+    "size": 65558
+  },
+  {
+    "path": "interface/lostera_hud_v32/potion_frame.ozt",
+    "md5": "25a5917ac263ecf060d0bbd095a5c1b7",
+    "size": 65558
+  },
+  {
+    "path": "interface/lostera_hud_v32/potion_plus.ozt",
+    "md5": "e9f9833da3583a5c159bbc6663c3d117",
+    "size": 65558
+  },
+  {
+    "path": "interface/lostera_hud_v32/rank.ozt",
+    "md5": "e98eb2046c5c85fbf834b2c5c456f082",
+    "size": 65558
+  },
+  {
+    "path": "interface/lostera_hud_v32/setting.ozt",
+    "md5": "57ae6032c922f47bd896585b2e5a57a4",
+    "size": 65558
+  },
+  {
+    "path": "interface/lostera_hud_v32/shop.ozt",
+    "md5": "b833639f72116529c0f0196d57e3001f",
+    "size": 65558
+  },
+  {
+    "path": "interface/lostera_hud_v32/show.ozt",
+    "md5": "cb511e8ed9c02c3a4b44b2025500156e",
+    "size": 65558
+  },
+  {
+    "path": "interface/lostera_hud_v32/skill_ring.ozt",
+    "md5": "ec4643b0f0e32b01a7e1c56200eeaf9c",
+    "size": 262166
+  },
+  {
+    "path": "interface/lostera_hud_v32/spost.ozt",
+    "md5": "7b9d4c10f3d943f8b047f2ae5e1131a8",
+    "size": 65558
+  },
+  {
+    "path": "interface/lostera_hud_v32/status_back.ozt",
+    "md5": "04acbe167409c7cbad5715f4fe3d3a87",
+    "size": 524310
+  },
+  {
+    "path": "interface/lostera_hud_v32/target.ozt",
+    "md5": "1b0b1cd26c3733614b49b753d081d587",
+    "size": 262166
+  },
+  {
     "path": "interface/lostkalima.ozt",
     "md5": "578e1281d1ffc1442ded67f2e020933c",
     "size": 59808

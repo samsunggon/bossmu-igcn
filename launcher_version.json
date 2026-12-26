@@ -4,17 +4,17 @@
     {
       "id": "core",
       "label": "Core Data & UI",
-      "version": 2,
-      "url": "https://github.com/samsunggon/bossmu-igcn/releases/download/assets-v1/core.zip",
-      "md5": "ecd65f5b878cf97fba6e11a1fa9892a2",
-      "size": 35787698,
+      "version": 1,
+      "url": "https://github.com/samsunggon/bossmu-igcn/releases/download/assets-opening/core.zip",
+      "md5": "c4f8161b13d87e1a3c2845cea0480acb",
+      "size": 36276157,
       "required": true
     },
     {
       "id": "characters",
       "label": "Characters & Items",
-      "version": 2,
-      "url": "https://github.com/samsunggon/bossmu-igcn/releases/download/assets-v1/characters.zip",
+      "version": 1,
+      "url": "https://github.com/samsunggon/bossmu-igcn/releases/download/assets-opening/characters.zip",
       "md5": "f8efda48b21855437a5e36c7cd558b03",
       "size": 176381415,
       "required": true
@@ -23,7 +23,7 @@
       "id": "worlds_a",
       "label": "World Maps (1/2)",
       "version": 1,
-      "url": "https://github.com/samsunggon/bossmu-igcn/releases/download/assets-v1/worlds_a.zip",
+      "url": "https://github.com/samsunggon/bossmu-igcn/releases/download/assets-opening/worlds_a.zip",
       "md5": "64d6d14ec8c5dfb9ce529307b3eed15f",
       "size": 114494667,
       "required": true
@@ -32,7 +32,7 @@
       "id": "worlds_b",
       "label": "World Maps (2/2)",
       "version": 1,
-      "url": "https://github.com/samsunggon/bossmu-igcn/releases/download/assets-v1/worlds_b.zip",
+      "url": "https://github.com/samsunggon/bossmu-igcn/releases/download/assets-opening/worlds_b.zip",
       "md5": "25e13cadcc9e23b93b9c06a78804f0be",
       "size": 209087934,
       "required": true
@@ -41,7 +41,7 @@
       "id": "audio",
       "label": "Sound & Music",
       "version": 1,
-      "url": "https://github.com/samsunggon/bossmu-igcn/releases/download/assets-v1/audio.zip",
+      "url": "https://github.com/samsunggon/bossmu-igcn/releases/download/assets-opening/audio.zip",
       "md5": "e5f60b90ffe62af7c599253dc7303609",
       "size": 323200703,
       "required": true
