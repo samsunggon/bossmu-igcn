@@ -1,6 +1,6 @@
-{
-  "versionCode": 706,
-  "versionName": "v6.4.66",
-  "updateUrl": "https://github.com/samsunggon/bossmu-igcn/releases/download/v6.4.66/BossMU.apk",
-  "changeLog": "[NEED TEST - Please verify after updating]\n- Enabled Rage Fighter Master Skill Tree UI and auto-loading\n- Fixed Summoner skill visual effects visibility on mobile\n- Fixed Magic Backpack potion counting, manual use, and auto-potion (including Loren Ring)\n- Improved BK Rage combo timing, attack speed scaling, and reduced flinch interruption\n- Fixed RF Vitality melee damage display, Chain Drive targeting, and Dark Side DC guard\n- Reduced Select Server / Switch Character logout countdown to 2 seconds\n- Fixed accidental auto Select Server and auto-close during fast taps, Master Skill Tree clicks, and combos"
+
+  "versionCode": 707,
+  "versionName": "v6.4.67",
+  "updateUrl": "https://github.com/samsunggon/bossmu-igcn/releases/download/v6.4.67/BossMU.apk",
+  "changeLog": "BossMU Grand Opening - Official Release (v6.4.67)\n- Official Launch Build ready for Grand Opening (Dec 26)\n- Full PC & Mobile cross-play stability and server sync\n- Rage Fighter Master Skill Tree, Vitality melee, Chain Drive & Dark Side fixes\n- Summoner skill effects, Magic Backpack potions & Loren Ring auto-potion fixes\n- BK Rage combo timing, attack speed scaling & reduced flinch\n- Faster 2s Select Server / Switch Character countdown & touch tap protection"
 }
