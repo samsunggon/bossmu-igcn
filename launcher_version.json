@@ -4,10 +4,10 @@
     {
       "id": "core",
       "label": "Core Data & UI",
-      "version": 1,
+      "version": 2,
       "url": "https://github.com/samsunggon/bossmu-igcn/releases/download/assets-opening/core.zip",
-      "md5": "c4f8161b13d87e1a3c2845cea0480acb",
-      "size": 36276157,
+      "md5": "17088b86e0189a4a3d082b45ae661427",
+      "size": 36275409,
       "required": true
     },
     {
