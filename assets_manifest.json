@@ -2971,13 +2971,13 @@
   },
   {
     "path": "ingameshopscript/512.2014.124/ibspackage.txt",
-    "md5": "3dcc135ed5e349fa98b5ef38836cf9db",
-    "size": 6664
+    "md5": "8926f19ed870f5bed42a5b873a8c7636",
+    "size": 7116
   },
   {
     "path": "ingameshopscript/512.2014.124/ibsproduct.txt",
-    "md5": "0be95b3eb0f09ef9fee595e55a4b3e02",
-    "size": 14390
+    "md5": "319f012be14649c412d33c1d9290cb19",
+    "size": 24405
   },
   {
     "path": "interface/75x75.ozt",
@@ -16121,7 +16121,7 @@
   },
   {
     "path": "local/serverlist.bmd",
-    "md5": "a9f68d0b766e04e1ef27df227c270863",
+    "md5": "a5a4e61e9e269bfd9c9f2a6902e411bc",
     "size": 165
   },
   {
