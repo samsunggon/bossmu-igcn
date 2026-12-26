@@ -1,6 +1,6 @@
 {
-  "versionCode": 707,
-  "versionName": "v6.4.67",
-  "updateUrl": "https://github.com/samsunggon/bossmu-igcn/releases/download/v6.4.67/BossMU.apk",
-  "changeLog": "BossMU Grand Opening - Official Release (v6.4.67)\n- Official Launch Build ready for Grand Opening (Dec 26)\n- Full PC & Mobile cross-play stability and server sync\n- Rage Fighter Master Skill Tree, Vitality melee, Chain Drive & Dark Side fixes\n- Summoner skill effects, Magic Backpack potions & Loren Ring auto-potion fixes\n- BK Rage combo timing, attack speed scaling & reduced flinch\n- Faster 2s Select Server / Switch Character countdown & touch tap protection"
+  "versionCode": 708,
+  "versionName": "v6.4.68",
+  "updateUrl": "https://github.com/samsunggon/bossmu-igcn/releases/download/v6.4.68/BossMU.apk",
+  "changeLog": "BossMU Official Release (v6.4.68)\n- Cash Shop updated: WCoin(C) only (removed WCoin(P) & Goblin Point tabs; removed Accessory & Potion categories)\n- Cash Shop repricing: RF Card (350 WC), Summoner Card (200 WC), Magic Backpack (150 WC)\n- Full PC & Mobile cross-play stability and server sync"
 }
