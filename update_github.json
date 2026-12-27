@@ -1,6 +1,6 @@
 {
-  "versionCode": 711,
-  "versionName": "v6.4.71",
-  "updateUrl": "https://github.com/samsunggon/bossmu-igcn/releases/download/v6.4.71/BossMU.apk",
-  "changeLog": "BossMU Update (v6.4.71)\n- Fixed oversized NPC name and dialogue text on phones (overhead text now scales like LDPlayer)"
+  "versionCode": 714,
+  "versionName": "v6.4.74",
+  "updateUrl": "https://github.com/samsunggon/bossmu-igcn/releases/download/v6.4.74/BossMU.apk",
+  "changeLog": "BossMU Update (v6.4.74)\n- Buff icons aligned beside the HP bar (no joystick conflict on tap)\n- Mobile party HUD restyled to classic compact layout (gold leader name, red HP bar with numbers, X leave button)\n- Removed SPOST from the 1-tap inventory item menu\n- Party HUD clear of the minimap; fixed party HP/Mana flicker and wrong million values"
 }
