@@ -47,5 +47,15 @@
       "required": true
     }
   ],
-  "patches": []
+  "patches": [
+    {
+      "id": "patch_1",
+      "label": "patch_1",
+      "version": 1,
+      "url": "https://github.com/samsunggon/bossmu-igcn/releases/download/patch-1/patch_1_v1.zip",
+      "md5": "d037dda366548b8a4d661f0b3ecd7bc5",
+      "size": 6913,
+      "required": true
+    }
+  ]
 }
